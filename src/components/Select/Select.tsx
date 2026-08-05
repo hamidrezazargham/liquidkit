@@ -75,7 +75,13 @@ export function Select({
         <ChevronDownIcon size={18} className={cx('lk-select__chevron', open && 'is-open')} />
       </button>
       {open && (
-        <LiquidGlass radius={16} elevation={3} sheen={false} className="lk-select__menu" role="listbox">
+        <LiquidGlass
+          radius={16}
+          elevation={3}
+          sheen={false}
+          className="lk-select__menu"
+          role="listbox"
+        >
           {options.map((o) => (
             <button
               key={o.value}

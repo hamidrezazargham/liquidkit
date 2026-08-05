@@ -29,7 +29,10 @@ export const Tabs = forwardRef<HTMLDivElement, TabsProps>(function Tabs(
   const controlled = value != null
   const [internal, setInternal] = useState(defaultValue ?? items[0]?.id)
   const active = controlled ? value : internal
-  const idx = Math.max(0, items.findIndex((i) => i.id === active))
+  const idx = Math.max(
+    0,
+    items.findIndex((i) => i.id === active),
+  )
 
   const select = (id: string) => {
     if (!controlled) setInternal(id)

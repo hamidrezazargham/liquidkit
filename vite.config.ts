@@ -13,12 +13,7 @@ export default defineConfig(({ mode }) => {
         react(),
         dts({
           include: ['src'],
-          exclude: [
-            'src/test/**',
-            'src/**/*.stories.tsx',
-            'src/**/*.test.ts',
-            'src/**/*.test.tsx',
-          ],
+          exclude: ['src/test/**', 'src/**/*.stories.tsx', 'src/**/*.test.ts', 'src/**/*.test.tsx'],
         }),
       ],
       build: {

@@ -116,7 +116,12 @@ function ToastCard({ item, dismiss }: { item: ToastItem; dismiss: (id: string) =
           {action.label}
         </button>
       )}
-      <button type="button" className="lk-toast__close" aria-label="Dismiss" onClick={() => dismiss(id)}>
+      <button
+        type="button"
+        className="lk-toast__close"
+        aria-label="Dismiss"
+        onClick={() => dismiss(id)}
+      >
         <CloseIcon />
       </button>
     </LiquidGlass>

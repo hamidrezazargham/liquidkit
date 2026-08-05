@@ -58,7 +58,9 @@ export function Table<T>({
           <tr key={rowKey ? rowKey(row, i) : i}>
             {columns.map((c) => (
               <td key={c.key} style={{ textAlign: c.align ?? 'left' }}>
-                {c.render ? c.render(row, i) : ((row as Record<string, unknown>)[c.key] as ReactNode)}
+                {c.render
+                  ? c.render(row, i)
+                  : ((row as Record<string, unknown>)[c.key] as ReactNode)}
               </td>
             ))}
           </tr>

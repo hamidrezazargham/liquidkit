@@ -33,7 +33,18 @@ export interface TabBarProps {
 /** The iOS 26 floating tab bar: a glass capsule of icon+label tabs that can
  *  condense as the page scrolls. */
 export const TabBar = forwardRef<HTMLDivElement, TabBarProps>(function TabBar(
-  { items, value, defaultValue, onChange, condense = false, floating = true, tint = 'auto', elevation = 3, className, style },
+  {
+    items,
+    value,
+    defaultValue,
+    onChange,
+    condense = false,
+    floating = true,
+    tint = 'auto',
+    elevation = 3,
+    className,
+    style,
+  },
   ref,
 ) {
   const controlled = value != null
@@ -54,7 +65,12 @@ export const TabBar = forwardRef<HTMLDivElement, TabBarProps>(function TabBar(
       radius={floating ? undefined : 0}
       tint={tint}
       elevation={elevation}
-      className={cx('lk-tabbar', floating && 'lk-tabbar--floating', condensed && 'is-condensed', className)}
+      className={cx(
+        'lk-tabbar',
+        floating && 'lk-tabbar--floating',
+        condensed && 'is-condensed',
+        className,
+      )}
       style={style}
     >
       <div className="lk-tabbar__items" role="tablist">

@@ -18,7 +18,18 @@ export interface SliderProps {
 
 /** A glass range slider (native input under the hood — keyboard accessible). */
 export const Slider = forwardRef<HTMLInputElement, SliderProps>(function Slider(
-  { value, defaultValue = 50, min = 0, max = 100, step = 1, onChange, disabled = false, className, style, ...aria },
+  {
+    value,
+    defaultValue = 50,
+    min = 0,
+    max = 100,
+    step = 1,
+    onChange,
+    disabled = false,
+    className,
+    style,
+    ...aria
+  },
   ref,
 ) {
   const controlled = value != null

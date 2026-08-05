@@ -25,7 +25,17 @@ export interface ListProps {
 
 /** A grouped, inset list — the iOS Settings surface. Fill it with {@link ListRow}s. */
 export const List = forwardRef<HTMLDivElement, ListProps>(function List(
-  { children, header, footer, inset = true, tint = 'auto', elevation = 1, glass = true, className, style },
+  {
+    children,
+    header,
+    footer,
+    inset = true,
+    tint = 'auto',
+    elevation = 1,
+    glass = true,
+    className,
+    style,
+  },
   ref,
 ) {
   const group = <div className="lk-list__group">{children}</div>
@@ -76,7 +86,21 @@ export interface ListRowProps {
 
 /** A single row in a {@link List}: leading tile, title/subtitle, trailing detail or control. */
 export const ListRow = forwardRef<HTMLElement, ListRowProps>(function ListRow(
-  { as, leading, leadingFill, title, subtitle, detail, trailing, chevron, href, onClick, className, style, children },
+  {
+    as,
+    leading,
+    leadingFill,
+    title,
+    subtitle,
+    detail,
+    trailing,
+    chevron,
+    href,
+    onClick,
+    className,
+    style,
+    children,
+  },
   ref,
 ) {
   const interactive = !!(href || onClick)

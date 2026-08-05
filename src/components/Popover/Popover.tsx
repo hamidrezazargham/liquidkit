@@ -96,7 +96,12 @@ export function Popover({
           style={width ? ({ width } as CSSProperties) : undefined}
           role="dialog"
         >
-          {arrow && <span className={cx('lk-popover__arrow', `lk-popover__arrow--${placement}`)} aria-hidden="true" />}
+          {arrow && (
+            <span
+              className={cx('lk-popover__arrow', `lk-popover__arrow--${placement}`)}
+              aria-hidden="true"
+            />
+          )}
           <div className="lk-popover__content">{children}</div>
         </LiquidGlass>
       )}
